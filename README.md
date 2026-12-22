@@ -342,8 +342,3 @@ I'm always open to connecting with fellow developers, learning from others, disc
 <p align="center">
   <b>Thanks for visiting my profile! Let's connect and build something meaningful together. 🚀</b>
 </p>
-'''
-
-path = Path("/mnt/data/README.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created {path} ({len(readme):,} characters)")
