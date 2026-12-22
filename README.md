@@ -323,19 +323,6 @@ I'm interested in gaining more practical experience and contributing to projects
 
 ---
 
-# 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Karunya1912&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karunya1912&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Karunya1912&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
-
 # 🤝 Connect & Community
 
 I'm always open to connecting with fellow developers, learning from others, discussing new technologies, and exploring exciting software engineering opportunities.
